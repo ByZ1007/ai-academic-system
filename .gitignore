@@ -1,0 +1,57 @@
+# ─── Credentials & local environment ───────────────────────
+.env
+.env.*
+!.env.example
+vpn.txt
+*.pem
+*.key
+*.p12
+
+# ─── Python ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ─── Backend runtime data (sessions, DB, backups, outputs) ──
+backend/app.db
+backend/app.db-*
+backend/backups/
+backend/sessions/
+backend/**/outputs/
+*.db
+*.sqlite3
+
+# Local literature, release downloads, and maintenance files
+/literature/
+/artifacts/
+/.local/
+/ai-academic-system.zip
+
+# ─── Frontend build artifacts ───────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+*.tsbuildinfo
+
+# ─── Editors / OS ───────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
+
+# ─── Local assistant state ──────────────────────────────────
+.workbuddy/
+
+.server-pid
+.stop-request
